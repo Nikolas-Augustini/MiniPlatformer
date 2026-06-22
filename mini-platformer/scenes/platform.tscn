@@ -10,13 +10,13 @@ scale = Vector2(0.9018233, 1.1841116)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=366774082]
 position = Vector2(1.4680786, 0.95654297)
-scale = Vector2(1.2217757, 1.1837586)
+scale = Vector2(0.55645925, 0.53914434)
 texture = ExtResource("1_ba0x2")
 region_enabled = true
 region_rect = Rect2(0, 0, 48, 10)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1969775153]
 position = Vector2(1.4680786, 0.45654297)
-scale = Vector2(1.2217757, 1.1837586)
+scale = Vector2(0.55645925, 0.53914434)
 shape = SubResource("RectangleShape2D_7t1lk")
 one_way_collision = true

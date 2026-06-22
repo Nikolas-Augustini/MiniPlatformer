@@ -286,7 +286,6 @@ layer_0/tile_data = PackedInt32Array(327679, 2, 0, 262144, 2, 0, 458750, 2, 0, 4
 
 [node name="Killzone" parent="." unique_id=671066972 instance=ExtResource("6_p57ef")]
 position = Vector2(94, 139)
-collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=620603735]
 shape = SubResource("WorldBoundaryShape2D_7t1lk")
